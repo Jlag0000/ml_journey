@@ -1,0 +1,16 @@
+# Notas Semana 1
+
+## Diferencia entre print() y return
+Print devuelve la información que se encuentra dentro del print, en cualquier parte del proceso, mientras return devuelve el output de una función y solamente devuelve lo que le solicitas a diferencia del
+print que devuelve lo que le solicites, en el momento que este corriendo el print
+
+## Por qué usamos df.copy()
+Usamos df.copy() para evitar reescribir o modificar el dataframe original y asi poder manipular la copia libremente sin necesitar de volver a correr el dataframe en caso de que se haya eliminado
+o modificado un dato necesario
+
+## Diferencia entre print y raise en validaciones
+el print de nuevo corre en cualquier parte del proceso, mientras el raise en validaciones lo que hace es darte un mensaje tipo custom, en donde puedes añadir información igual que un print pero este
+se arroja en forma de error y te da mas información de cual fue el motivo por el cual fallo la funcion
+
+## Qué eliminamos del dataset y por qué
+Principalmente eliminamos, la columna customerID, los valores negativos o en 0 de las columnas quantity y unitprice y las rows que en el invoiceno comenzaran con C
